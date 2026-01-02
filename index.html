@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple music player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="player">
+        <div class="songImage">
+            <img id="musicArtwork" src="images/supermariobros.jpg" alt="" srcset="">
+        </div>
+        <div class="audioplayer">
+            
+            <h1 id="musicTitle">Super Mario Bros</h1>
+            <audio id="musicSource" src="audio/supermariobros.mp3"></audio>
+
+            <input type="range" name="audioTime" id="audioTime">
+            <div class="buttons">
+                <button onclick="playAudio()">play</button>
+                <button onclick="pauseAudio()">pause</button>
+                <button onclick="stopAudio()">stop</button>
+
+                <span>🔊<input type="range" name="audioVolume" id="audioVolume" step="1" min="0" max="100" value="100"
+                        onchange="audioVolumeChange(this)"></span>
+            </div>
+        </div>
+    </div>
+    <div id="musicList"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
